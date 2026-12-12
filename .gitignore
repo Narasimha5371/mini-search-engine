@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated index artifacts
+*.json
+!requirements.json
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
+.claude/
